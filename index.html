@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kursus Online - Pelajari Skill & Karier</title>
+    <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet" >
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.min.css">
+   
+    <style>
+        body { 
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; 
+            padding-top: 60px; 
+            background-color: #2A3350; 
+            color: #E0E0E0; 
+        }
+        section {
+            padding-top: 80px;
+            padding-bottom: 80px;
+        }
+
+        .navbar {
+            background-color: #212529 !important; 
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3) !important;
+        }
+        .navbar-brand span {
+            color: #17a2b8 !important; 
+        }
+        .nav-link:hover {
+            color: #17a2b8 !important;
+        }
+        .hero-bg { background: linear-gradient(135deg, #007bff, #0056b3); color: white; } 
+        .carousel-item { height: 450px; background-size: cover; background-position: center; }
+        .carousel-caption { 
+            background: rgba(0, 0, 0, 0.6);
+            padding: 30px;
+            border-radius: 10px;
+            max-width: 750px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .section-features {
+            background-color: #f8f9fa !important;
+            color: #343a40; 
+        }
+        .section-features h2 {
+            color: #212529; 
+            font-weight: 800 !important;
+        }
+        .feature-card { 
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out; 
+            border: none; 
+            background-color: #ffffff; 
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+        }
+        .feature-card:hover { 
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.18) !important; 
+        }
+        .feature-icon { 
+            font-size: 2.5rem; 
+            color: #ffc400d7;
+            margin-bottom: 1rem;
+        }
+        .bg-light-custom {
+            background-color: #e9ecef !important; 
+        }
+        .course-card { 
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out; 
+            border: 1px solid rgba(0,0,0,0.05);
+            border-radius: 12px;
+            overflow: hidden; 
+        }
+        .course-card:hover { 
+            transform: translateY(-6px); 
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15) !important; 
+        }
+        .course-card .card-img-top {
+            height: 180px;
+            object-fit: cover;
+        }
+        .strike-text { 
+            text-decoration: line-through; 
+            color: #adb5bd; 
+            font-size: 0.9em;
+        }
+        footer { 
+            background: #1a1d21; 
+            color: #adb5bd; 
+            padding: 40px 0 20px; 
+        }
+        footer a { color: #adb5bd; text-decoration: none; }
+        footer a:hover { color: #ffffff; }
+        .whatsapp-link { 
+            color: #25D366; 
+            text-decoration: none; 
+            transition: color 0.3s; 
+        }
+        .whatsapp-link:hover { color: #128C7E; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bolder fs-4" href="#home">ClassIT. <span class="text-info">id</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="#home">Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Kategori
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="#daftarkelas">Web Development</a></li>
+                            <li><a class="dropdown-item" href="#daftarkelas">Data Science</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#daftarkelas">Semua Kelas</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#tentang">Tentang</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <section id="home" class="p-0">
+        <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+            
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+
+            <div class="carousel-inner">
+                <div class="carousel-item active hero-bg" style="background-image: url('https://cdn.pixabay.com/photo/2021/08/04/13/06/software-developer-6521720_1280.jpg');">
+                    <div class="d-flex align-items-center justify-content-center h-100">
+                         <div class="carousel-caption text-center">
+                            <h1 class="display-3 fw-bolder mb-3 text-warning">Upgrade Skill Anda di ClassIT</h1>
+                            <br>
+                            <a href="#daftarkelas" class="btn btn-warning btn-lg shadow fw-bold">Mulai Sekarang</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item hero-bg" style="background-image: url('https://media.istockphoto.com/id/1258130546/id/vektor/konsep-pengembangan-web-pemrograman-dan-spanduk-pengkodean-ilustrasi-stok.jpg?s=1024x1024&w=is&k=20&c=OpXnPIpKzl4BM6f2fKrWyyvRyEKw2aCUtevHBD6-Ecw=');">
+                   <div class="d-flex align-items-center justify-content-center h-100">
+                       <div class="carousel-caption text-center">
+                            <h2 class="display-4 fw-bold">Kelas Python untuk Data Science</h2>
+                            <br>
+                            <a href="#daftarkelas" class="btn btn-outline-light btn-lg shadow fw-bold">Lihat Detail</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item hero-bg" style="background-image: url('https://media.istockphoto.com/id/1288793836/id/foto/desktop-desain-grafis.jpg?s=1024x1024&w=is&k=20&c=Jf0mlWGpDrczZvtiBStKwCP2w8bZ3iUrpwrvE_wIy38=');">
+                   <div class="d-flex align-items-center justify-content-center h-100">
+                       <div class="carousel-caption text-center">
+                            <h3 class="fw-bold">Kuasi Desain Grafis dari Nol</h3>
+                            <p class="fs-6">Belajar dari mentor berpengalaman di industri kreatif.</p>
+                            <a href="#tentang" class="btn btn-secondary btn-lg shadow fw-bold">Tentang Kami</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </section>
+    
+    <section class="section-features"> 
+        <div class="container">
+            <h2 class="text-center fw-bolder mb-5">Kenapa Memilih Kami?</h2>
+            <div class="row row-cols-1 row-cols-md-3 g-4 text-center">
+                <div class="col">
+                    <div class="feature-card p-4 h-100 shadow-sm">
+                        <div class="card-body">
+                            <i class="bi bi-mortarboard feature-icon"></i>
+                            <h5 class="card-title fw-bold">Tutor Profesional</h5>
+                            <p class="card-text text-muted">Belajar langsung dari praktisi industri berpengalaman.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="feature-card p-4 h-100 shadow-sm">
+                        <div class="card-body">
+                            <i class="bi bi-file-earmark-code feature-icon"></i>
+                            <h5 class="card-title fw-bold">Kurikulum Terkini</h5>
+                            <p class="card-text text-muted">Materi yang relevan dengan kebutuhan pasar kerja saat ini.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="feature-card p-4 h-100 shadow-sm">
+                        <div class="card-body">
+                            <i class="bi bi-award feature-icon"></i>
+                            <h5 class="card-title fw-bold">Sertifikat Resmi</h5>
+                            <p class="card-text text-muted">Dapatkan sertifikat yang diakui setelah menyelesaikan kursus.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="daftarkelas" class="py-5 bg-light-custom" >
+        <div class="container">
+            <h2 class="text-center fw-bold mb-4 text-dark">Kelas Unggulan Pilihan</h2>
+            <h5 class="text-center mb-5 lead text-secondary"> tingkatkan skill Anda? Pilih kelas favorit di bawah ini!</h5>
+            
+            <ul class="nav nav-tabs justify-content-center mb-5" id="courseTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active fw-bold text-dark" id="all-tab" data-bs-toggle="tab" data-bs-target="#all" type="button" role="tab" aria-controls="all" aria-selected="true">Semua Kelas</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link fw-bold text-dark" id="web-tab" data-bs-toggle="tab" data-bs-target="#web" type="button" role="tab" aria-controls="web" aria-selected="false">Web Dev</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link fw-bold text-dark" id="design-tab" data-bs-toggle="tab" data-bs-target="#design" type="button" role="tab" aria-controls="design" aria-selected="false">Design</button>
+                </li>
+            </ul>
+
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+                
+                <div class="col">
+                    <div class="card course-card h-100 shadow border-0">
+                        <img src="https://media.istockphoto.com/id/1288793836/id/foto/desktop-desain-grafis.jpg?s=1024x1024&w=is&k=20&c=Jf0mlWGpDrczZvtiBStKwCP2w8bZ3iUrpwrvE_wIy38=" class="card-img-top" alt="Kelas Desain Grafis" />
+                        <div class="card-body d-flex flex-column p-3">
+                            <h6 class="card-title fw-semibold mb-1 text-dark">Kelas Desain Grafis: Pemula Sampai Mahir (+Projects)</h6>
+                            <span class="badge text-bg-danger rounded-pill align-self-start mb-2">Terlaris 🔥</span>
+                            <div class="d-flex align-items-center justify-content-between mt-auto pt-2 border-top">
+                                <div>
+                                    <span class="fw-bold text-primary fs-5">Rp139.000</span>
+                                    <span class="strike-text ms-1">Rp159.000</span>
+                                </div>
+                                <a href="#" class="btn btn-primary btn-sm fw-bold" data-bs-toggle="modal" data-bs-target="#registrationModal" data-class="Kelas Desain Grafis: Pemula Sampai Mahir" data-desc="Kelas desain grafis dari dasar hingga tingkat mahir, lengkap dengan proyek portofolio.">Daftar</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card course-card h-100 shadow border-0">
+                        <img src="https://cdn.pixabay.com/photo/2021/08/04/13/06/software-developer-6521720_1280.jpg" class="card-img-top" alt="Kelas Web Development" />
+                        <div class="card-body d-flex flex-column p-3">
+                            <h6 class="card-title fw-semibold mb-1 text-dark">Kelas Web Development (HTML, CSS, JavaScript)</h6>
+                            <span class="badge text-bg-success rounded-pill align-self-start mb-2">New 🚀</span>
+                            <div class="d-flex align-items-center justify-content-between mt-auto pt-2 border-top">
+                                <div>
+                                    <span class="fw-bold text-primary fs-5">Rp129.000</span>
+                                    <span class="strike-text ms-1">Rp149.000</span>
+                                </div>
+                                <a href="#" class="btn btn-primary btn-sm fw-bold" data-bs-toggle="modal" data-bs-target="#registrationModal" data-class="Kelas Web Development (HTML, CSS, JavaScript)" data-desc="Mempelajari dasar-dasar pengembangan web front-end dan back-end.">Daftar</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card course-card h-100 shadow border-0">
+                        <img src="https://c8.alamy.com/comp/2XRWNM6/python-programming-language-logo-displayed-notebook-2XRWNM6.jpg" class="card-img-top" alt="kelas Python lengkap" />
+                        <div class="card-body d-flex flex-column p-3">
+                            <h6 class="card-title fw-semibold mb-1 text-dark">Kelas Python Lengkap: Pemula Sampai Mahir</h6>
+                            <span class="badge text-bg-warning text-dark rounded-pill align-self-start mb-2">Premium 👑</span>
+                            <div class="d-flex align-items-center justify-content-between mt-auto pt-2 border-top">
+                                <div>
+                                    <span class="fw-bold text-primary fs-5">Rp129.000</span>
+                                    <span class="strike-text ms-1">Rp149.000</span>
+                                </div>
+                                <a href="#" class="btn btn-primary btn-sm fw-bold" data-bs-toggle="modal" data-bs-target="#registrationModal" data-class="Kelas Python Lengkap: Pemula Sampai Mahir" data-desc="Fokus pada penguasaan bahasa pemrograman Python untuk Data Science dan Web Development.">Daftar</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card course-card h-100 shadow border-0">
+                        <img src="https://tse1.mm.bing.net/th/id/OIP.xE0z82PocOXudr0Qi4jtgwHaEK?pid=Api&P=0&h=180" class="card-img-top" alt="Microsoft excel" />
+                        <div class="card-body d-flex flex-column p-3">
+                            <h6 class="card-title fw-semibold mb-1 text-dark">Microsoft Excel untuk Pemula hingga Profesional</h6>
+                            <span class="badge text-bg-info rounded-pill align-self-start mb-2">Populer ⭐</span>
+                            <div class="d-flex align-items-center justify-content-between mt-auto pt-2 border-top">
+                                <div>
+                                    <span class="fw-bold text-primary fs-5">Rp100.000</span>
+                                    <span class="strike-text ms-1">Rp159.000</span>
+                                </div>
+                                <a href="#" class="btn btn-primary btn-sm fw-bold" data-bs-toggle="modal" data-bs-target="#registrationModal" data-class="Microsoft Excel untuk Pemula hingga Profesional" data-desc="Pelajari fungsi dasar hingga lanjutan di Microsoft Excel untuk analisis data.">Daftar</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            
+            <div class="mt-5">
+              <div class="alert alert-info d-flex align-items-center shadow-sm" role="alert">
+                <i class="bi bi-info-circle-fill flex-shrink-0 me-2" style="font-size: 1.5rem;"></i>
+                <div>
+                  <small>Semua kelas mendapatkan **akses seumur hidup** dan **sertifikat penyelesaian**.</small>
+                </div>
+              </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="tentang" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="https://cdn.pixabay.com/photo/2023/11/23/12/19/classroom-8407932_1280.png" class="img-fluid rounded-3 shadow-lg" alt="Tentang Kami">
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="fw-bold mb-3">Tentang Kami</h2>
+                    <p class="lead text-light">ClassIT.id adalah platform belajar online terdepan di Indonesia yang didedikasikan untuk membantu Anda menguasai skill digital dan memajukan karier.</p>
+                    <p class="lead text-light">Didirikan oleh para profesional berpengalaman, kami menawarkan kelas berkualitas tinggi dengan tutor bersertifikat. Fokus kami adalah pada kurikulum praktis yang dapat langsung diterapkan di dunia kerja.</p>
+                    <ul class="list-group list-group-flush mb-4 shadow-sm">
+                         <li class="list-group-item bg-transparent text-light border-secondary d-flex align-items-center"><i class="bi bi-check-circle-fill text-success me-2"></i> Materi Praktis & Relevan</li>
+                         <li class="list-group-item bg-transparent text-light border-secondary d-flex align-items-center"><i class="bi bi-check-circle-fill text-success me-2"></i> Dukungan Komunitas Aktif</li>
+                         <li class="list-group-item bg-transparent text-light border-secondary d-flex align-items-center"><i class="bi bi-check-circle-fill text-success me-2"></i> Harga Terjangkau & Transparan</li>
+                    </ul>
+                    <a href="#daftarkelas" class="btn btn-outline-primary fw-bold">Lihat Kelas Kami <i class="bi bi-arrow-right-short"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <footer id="kontak" class="text-center">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mb-4 mb-md-0 text-md-start">
+                    <h5 class="fw-bold text-uppercase mb-3 text-white">Hubungi Kami</h5>
+                    <p class="mb-2">Hubungi via WhatsApp untuk info lebih lanjut.</p>
+                    <a href="https://wa.me/081315012607" class="whatsapp-link fs-4 d-inline-flex align-items-center fw-bold" target="_blank" rel="noopener">
+                        <i class="bi bi-whatsapp me-2"></i> 0813-1501-2607
+                    </a>
+                    <p class="small text-white-50 mt-2">Jam kerja: Senin - Jumat (09:00 - 17:00 WIB)</p>
+                </div>
+                <div class="col-md-6 mb-4 mb-md-0 text-md-end">
+                    <h5 class="fw-bold text-uppercase mb-3 text-white">Informasi</h5>
+                    <p>&copy; 2025 ClassIT.id. Semua hak dilindungi.</p>
+                    <ul class="list-inline justify-content-md-end d-flex">
+                        <li class="list-inline-item"><a href="#" class="text-white text-decoration-none small">Privacy Policy</a></li>
+                        <li class="list-inline-item"><span class="text-white-50">|</span></li>
+                        <li class="list-inline-item"><a href="#" class="text-white text-decoration-none small">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="registrationModal" tabindex="-1" aria-labelledby="registrationModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title" id="registrationModalLabel"><i class="bi bi-person-fill-add me-2"></i>Formulir Pendaftaran</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p class="text-muted small">Anda akan mendaftar untuk kelas:</p>
+                    <h6 id="modalClassTitle" class="fw-bold text-primary mb-3"></h6>
+                    <p id="modalClassDesc" class="small text-secondary border-bottom pb-3 mb-3"></p>
+                    
+                    <form id="registrationForm" class="p-3 border rounded bg-light">
+                        <div class="mb-3">
+                            <label for="name" class="form-label fw-semibold text-dark">Nama Lengkap <span class="text-danger">*</span></label>
+                            <input type="text" class="form-control" id="name" placeholder="Masukkan nama Anda" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label fw-semibold text-dark">Email <span class="text-danger">*</span></label>
+                            <input type="email" class="form-control" id="email" placeholder="contoh@mail.com" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="phone" class="form-label fw-semibold text-dark">Nomor WhatsApp</label>
+                            <input type="tel" class="form-control" id="phone" placeholder="Cth: 08123456789">
+                            <div id="phoneHelp" class="form-text">Pastikan nomor aktif untuk konfirmasi.</div>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg w-100 mt-3 fw-bold">Submit Pendaftaran</button>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Batal</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Smooth scroll disempurnakan dengan offset navbar
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    const offset = 60; 
+                    const elementPosition = targetElement.getBoundingClientRect().top + window.scrollY;
+                    const offsetPosition = elementPosition - offset;
+
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        var registrationModal = document.getElementById('registrationModal');
+        registrationModal.addEventListener('show.bs.modal', function (event) {
+            var button = event.relatedTarget;
+            var className = button.getAttribute('data-class');
+            var classDesc = button.getAttribute('data-desc');
+
+            var modalTitle = registrationModal.querySelector('#modalClassTitle');
+            var modalDesc = registrationModal.querySelector('#modalClassDesc');
+            
+            modalTitle.textContent = className;
+            modalDesc.textContent = classDesc;
+            
+            document.getElementById('registrationForm').reset();
+        });
+
+        document.getElementById('registrationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Pendaftaran kelas "' + document.getElementById('modalClassTitle').textContent + '" berhasil disubmit! Kami akan segera menghubungi Anda.');
+            var modal = bootstrap.Modal.getInstance(registrationModal);
+            modal.hide();
+            this.reset();
+        });
+    </script>
+</body>
+</html>
